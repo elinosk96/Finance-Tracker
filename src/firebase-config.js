@@ -4,13 +4,13 @@ import { getFirestore, collection, getDocs, getDoc, addDoc, updateDoc, doc, quer
 
 // Your Firebase configuration
 const firebaseConfig = {
-    apiKey: "AIzaSyDIn6vK5msdYVgrShNtQ4kTGQtgfcEW3tw",
-    authDomain: "finance-tracker-60729.firebaseapp.com",
-    projectId: "finance-tracker-60729",
-    storageBucket: "finance-tracker-60729.firebasestorage.app",
-    messagingSenderId: "904426472835",
-    appId: "1:904426472835:web:85eb46b7c0e50a3610a2b6",
-    measurementId: "G-EHK8VCXXQ3"
+    apiKey: "",
+    authDomain: "",
+    projectId: "",
+    storageBucket: "",
+    messagingSenderId: "",
+    appId: "",
+    measurementId: ""
 };
 
 // Initialize Firebase

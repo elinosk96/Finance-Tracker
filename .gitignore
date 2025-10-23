@@ -6,7 +6,7 @@
 .pnp.js
 
 # sensitive data
-/src/firebase-config.js
+# /src/firebase-config.js
 
 # testing
 /coverage
